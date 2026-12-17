@@ -1,16 +1,26 @@
+
 # 💻 C++ Algorithms & Problem Solving – Level 2
+
+![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
+![Problems](https://img.shields.io/badge/Problems-46-brightgreen)
+![Level](https://img.shields.io/badge/Level-2-orange)
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
 
 **Welcome to my C++ Algorithms & Problem Solving repository!**
 
 This repository contains my solutions to programming problems using C++. It is part of my continuous journey to improve my programming skills, strengthen my logical thinking, and develop a solid understanding of algorithms and problem-solving techniques.
 
 Each problem is organized in its own folder, containing:
+
 - `Solutions.cpp` – C++ source code.
 - `README.md` – Problem explanation, algorithm, and solution documentation.
 
+---
+
 ## 📚 Problems & Solutions
 
-This repository currently contains **40 programming problems**.
+This repository currently contains **46 programming problems**.
 
 | # | Problem |
 |---|---|
@@ -54,32 +64,135 @@ This repository currently contains **40 programming problems**.
 | 38 | [Shuffle Array Elements](Shuffle%20Array%20Elements/) |
 | 39 | [Sum of Random Numbers in an Array](Sum%20of%20Random%20Numbers%20in%20an%20Array/) |
 | 40 | [Sum of Two Arrays](Sum%20of%20Two%20Arrays/) |
+| 41 | [Check Whether an Array Is Palindrome](Check%20Whether%20an%20Array%20Is%20Palindrome/) |
+| 42 | [Count Even Numbers in an Array](Count%20Even%20Numbers%20in%20an%20Array/) |
+| 43 | [Count Negative Numbers in an Array](Count%20Negative%20Numbers%20in%20an%20Array/) |
+| 44 | [Count Odd Numbers in an Array](Count%20Odd%20Numbers%20in%20an%20Array/) |
+| 45 | [Count Positive Numbers in an Array](Count%20Positive%20Numbers%20in%20an%20Array/) |
+| 46 | [Implement Mathematical Functions in C++](Implement%20Mathematical%20Functions%20in%20C%2B%2B/) |
+
+---
 
 ## 🧠 Concepts & Skills Practiced
 
-Through these exercises, I practice and develop my understanding of:
+Through these exercises, I practice and develop my understanding of the following programming concepts:
 
-- **Fundamentals:** Variables, data types, conditions, and loops.
-- **Functions:** Function creation, parameters, return values, and references.
-- **Arrays:** Searching, copying, sorting-related operations, and manipulation.
-- **Number Algorithms:** Prime numbers, perfect numbers, palindromes, and digit operations.
-- **Randomization:** Generating random numbers, characters, and keys.
-- **Strings & Characters:** Character manipulation, encryption, and decryption.
-- **Problem Solving:** Breaking problems into smaller steps and designing logical solutions.
+### 1. Programming Fundamentals
+
+- Variables and constants.
+- Data types and type conversion.
+- Arithmetic and logical operators.
+- Conditional statements.
+- For, while, and do-while loops.
+- Nested loops.
+- Enumerations (Enums).
+- Input validation.
+
+### 2. Functions & Modular Programming
+
+- Function declarations and definitions.
+- Function parameters and return values.
+- Passing arguments by value.
+- Passing arguments by reference.
+- Creating reusable functions.
+- Breaking complex problems into smaller functions.
+- Writing clean and maintainable code.
+
+### 3. Arrays & Array Manipulation
+
+- Declaring and initializing arrays.
+- Reading and displaying array elements.
+- Adding elements to arrays.
+- Copying arrays.
+- Reversing array elements.
+- Searching for specific elements.
+- Finding maximum and minimum values.
+- Calculating sums and averages.
+- Removing duplicate values.
+- Shuffling array elements.
+- Checking whether an array is a palindrome.
+
+### 4. Number Algorithms
+
+- Prime numbers.
+- Perfect numbers.
+- Palindrome numbers.
+- Digit extraction.
+- Digit frequency counting.
+- Reversing numbers.
+- Calculating the sum of digits.
+- Multiplication tables.
+- Number patterns.
+
+### 5. Number Classification
+
+- Odd and even numbers.
+- Positive and negative numbers.
+- Counting numbers based on specific conditions.
+- Filtering array elements.
+- Copying selected elements into new arrays.
+
+### 6. Randomization
+
+- Generating random numbers.
+- Generating random characters.
+- Generating random keys.
+- Filling arrays with random values.
+- Randomly shuffling array elements.
+
+### 7. Strings & Characters
+
+- Character manipulation.
+- ASCII character operations.
+- Generating letter combinations.
+- Basic text encryption and decryption.
+- Letter patterns.
+- Brute-force password guessing as an educational exercise.
+
+### 8. Mathematical Functions
+
+- Implementing custom mathematical functions.
+- Calculating absolute values.
+- Extracting fractional parts.
+- Rounding numbers.
+- Calculating floor and ceiling values.
+- Calculating square roots.
+- Comparing custom implementations with standard C++ mathematical functions.
+- Handling positive and negative numbers.
+- Understanding floating-point operations and mathematical edge cases.
+
+### 9. Algorithmic Thinking & Problem Solving
+
+- Understanding problem requirements.
+- Breaking problems into smaller steps.
+- Designing logical algorithms.
+- Selecting appropriate programming techniques.
+- Avoiding unnecessary operations.
+- Testing and debugging solutions.
+- Handling special cases.
+- Improving code readability and reusability.
+
+---
 
 ## 🛠️ Technologies & Tools
 
 | Technology | Usage |
 |---|---|
-| C++ | Programming language |
-| Visual Studio | Development environment |
+| C++ | Main programming language |
+| C++ Standard Library | Built-in functions and utilities |
+| Visual Studio 2022 | Development environment |
+| GCC / G++ | C++ compilation |
 | Git | Version control |
 | GitHub | Source code hosting and documentation |
 | Markdown | Project documentation |
 
+---
+
 ## 🚀 How to Run
 
 ### 1. Clone the Repository
+
+Open your terminal or command prompt and execute:
 
 ```bash
 git clone https://github.com/khayatmohamed/CPP-Algorithms-Problem-Solving-Level-2.git
@@ -95,6 +208,12 @@ cd CPP-Algorithms-Problem-Solving-Level-2
 
 Choose the problem you want to explore.
 
+For example:
+
+```bash
+cd "Check Whether an Array Is Palindrome"
+```
+
 ### 4. Compile the C++ Source Code
 
 Open `Solutions.cpp` and compile it using a C++ compiler.
@@ -107,19 +226,37 @@ g++ Solutions.cpp -o solution
 
 ### 5. Run the Program
 
-Linux / macOS:
+**Linux / macOS:**
 
 ```bash
 ./solution
 ```
 
-Windows:
+**Windows Command Prompt:**
 
-```bash
+```cmd
 solution.exe
 ```
 
-You can also use Visual Studio to build and run the individual programs.
+**Windows PowerShell:**
+
+```powershell
+.\solution.exe
+```
+
+### 6. Using Visual Studio
+
+You can also run the programs using Visual Studio:
+
+1. Open Visual Studio.
+2. Create a new C++ Console Application.
+3. Copy the source code from `Solutions.cpp`.
+4. Build the project.
+5. Run the program using `Ctrl + F5`.
+
+Each problem is an independent program and should be compiled separately.
+
+---
 
 ## 📂 Repository Structure
 
@@ -130,11 +267,47 @@ CPP-Algorithms-Problem-Solving-Level-2/
 │   ├── README.md
 │   └── Solutions.cpp
 │
+├── Calculate Average of Random Numbers in an Array/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Check Whether a Number Exists in an Array/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Check Whether a Number Is Perfect/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Check Whether an Array Is Palindrome/
+│   ├── README.md
+│   └── Solutions.cpp
+│
 ├── Copy Distinct Numbers to a New Array/
 │   ├── README.md
 │   └── Solutions.cpp
 │
 ├── Count Digit Frequency/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Count Even Numbers in an Array/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Count Negative Numbers in an Array/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Count Odd Numbers in an Array/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Count Positive Numbers in an Array/
+│   ├── README.md
+│   └── Solutions.cpp
+│
+├── Implement Mathematical Functions in C++/
 │   ├── README.md
 │   └── Solutions.cpp
 │
@@ -147,25 +320,90 @@ CPP-Algorithms-Problem-Solving-Level-2/
 └── README.md
 ```
 
+---
+
 ## 📈 Learning Progress
 
 | Category | Progress |
 |---|---:|
-| Problem folders | 40 |
-| Individual README files | 40 |
-| C++ source files | 40 |
+| Total programming problems | 46 |
+| Problem folders | 46 |
+| Individual README files | 46 |
+| C++ source files | 46 |
 | Programming language | C++ |
 | Learning level | Level 2 |
+| Repository status | In Progress |
 
-## 🎯 Goals
+---
+
+## 📝 Problem Documentation
+
+Each problem folder contains its own documentation and C++ implementation.
+
+The documentation is intended to help readers understand:
+
+- The problem description.
+- The expected input and output.
+- The algorithm and solution approach.
+- The C++ implementation.
+- The programming concepts used.
+- Example results.
+
+This approach helps me understand not only how to solve a problem but also why the solution works.
+
+---
+
+## 💡 My Problem-Solving Approach
+
+For each programming problem, I follow these steps:
+
+1. Read and understand the problem carefully.
+2. Identify the required inputs and expected outputs.
+3. Break the problem into smaller tasks.
+4. Design a logical algorithm.
+5. Implement the solution using C++.
+6. Test the solution with different inputs.
+7. Identify and handle special cases.
+8. Debug and improve the code.
+9. Document the solution.
+10. Review the algorithm and explore alternative approaches.
+
+---
+
+## 🎯 Learning Objectives
 
 My objectives with this repository are to:
 
-1. Improve my algorithmic thinking.
-2. Strengthen my C++ programming fundamentals.
-3. Practice solving increasingly challenging problems.
-4. Write clean, readable, and reusable code.
-5. Build a strong foundation for advanced programming and software development.
+- Improve my algorithmic thinking.
+- Strengthen my C++ programming fundamentals.
+- Develop strong logical thinking skills.
+- Practice solving increasingly challenging problems.
+- Understand how algorithms work internally.
+- Improve my debugging skills.
+- Write clean, readable, and reusable code.
+- Develop good programming habits.
+- Learn modular programming techniques.
+- Build a strong foundation for advanced programming and software development.
+
+---
+
+## 🗺️ Learning Roadmap
+
+- [x] C++ programming fundamentals.
+- [x] Conditional statements and loops.
+- [x] Functions and modular programming.
+- [x] Number algorithms.
+- [x] Arrays and array manipulation.
+- [x] Random number generation.
+- [x] String and character manipulation.
+- [x] Mathematical function implementation.
+- [ ] Advanced problem-solving techniques.
+- [ ] Object-oriented programming (OOP).
+- [ ] Data structures.
+- [ ] Advanced algorithms.
+- [ ] Software development projects.
+
+---
 
 ## 📌 About This Repository
 
@@ -173,8 +411,32 @@ This repository represents my ongoing journey in learning C++ and mastering prob
 
 I continuously practice new exercises, explore different approaches, improve my code, and document my solutions to track my progress as a programmer.
 
-**Learning by solving problems, one algorithm at a time.** 🚀
+My focus is not simply on completing programming exercises, but on developing the ability to think logically, understand problems deeply, and design effective solutions independently.
 
 ---
 
-⭐ If you find this repository useful, feel free to explore the solutions and follow my learning journey!
+## 👨‍💻 Author
+
+**Mohamed Khayat**
+
+- GitHub: [@khayatmohamed](https://github.com/khayatmohamed)
+- Repository: [CPP Algorithms & Problem Solving – Level 2](https://github.com/khayatmohamed/CPP-Algorithms-Problem-Solving-Level-2)
+
+Passionate about programming, algorithms, problem solving, and continuous learning.
+
+---
+
+## ⭐ Support
+
+If you find this repository useful:
+
+- Give the repository a star.
+- Explore the programming solutions.
+- Share it with other programming learners.
+- Follow my GitHub profile to see my learning progress.
+
+---
+
+**Learning by solving problems, one algorithm at a time.** 🚀
+
+**Practice consistently. Think logically. Keep improving.**
